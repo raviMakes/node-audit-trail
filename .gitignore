@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-test/
+*.log
+*.ndjson
+.env
+.DS_Store
+Thumbs.db
+coverage/

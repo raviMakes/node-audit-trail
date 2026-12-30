@@ -1,0 +1,56 @@
+{
+  "name": "node-audit-trail",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/Node.js audit logging library for tracking user activities, system changes, and compliance events with tamper-evident hash chaining.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test \"dist-test/test/*.test.js\"",
+    "clean": "node -e \"const fs=require('fs'); fs.rmSync('dist',{recursive:true,force:true}); fs.rmSync('dist-test',{recursive:true,force:true});\""
+  },
+  "keywords": [
+    "audit",
+    "audit-log",
+    "audit-trail",
+    "compliance",
+    "soc2",
+    "gdpr",
+    "hipaa",
+    "logging",
+    "security",
+    "hash-chain",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "raviMakes <https://github.com/raviMakes>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raviMakes/node-audit-trail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raviMakes/node-audit-trail/issues"
+  },
+  "homepage": "https://github.com/raviMakes/node-audit-trail#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
